@@ -1,6 +1,6 @@
 {
-  "title": "Coordinamento della cittadella sportiva",
-  "description": "Segui luoghi, attività, responsabilità e scadenze del progetto. Un elenco di domande aiuta a chiarire le decisioni e a coordinare i soggetti coinvolti.",
+  "title": "Cittadella dello sport: il progetto di tutti",
+  "description": "Cosa si fa, chi lo fa, entro quando e con quali soldi. Ogni passo è pubblico e verificabile. Tutti i dati sono di esempio.",
   "accent": "indigo",
   "pages": [
     {
@@ -23,7 +23,6 @@
       ],
       "columns": [
         "Luogo",
-        "Coordinate",
         "Attività",
         "Responsabile",
         "Scadenza",
@@ -32,7 +31,6 @@
       "rows": [
         [
           "Parco delle Vele",
-          "44.7321, 10.1842",
           "Verificare accessi e percorsi",
           "Neri",
           "18/09/2026",
@@ -40,7 +38,6 @@
         ],
         [
           "Piana dei Nubi",
-          "44.7354, 10.1881",
           "Raccogliere esigenze delle associazioni",
           "Lumo",
           "22/09/2026",
@@ -48,7 +45,6 @@
         ],
         [
           "Campo delle Lanterne",
-          "44.7298, 10.1903",
           "Valutare spazi e servizi sportivi",
           "Vela",
           "25/09/2026",
@@ -56,7 +52,6 @@
         ],
         [
           "Giardino dei Salici",
-          "44.7372, 10.1819",
           "Mappare vincoli e accessi",
           "Neri",
           "29/09/2026",
@@ -64,7 +59,6 @@
         ],
         [
           "Piazza delle Nuvole",
-          "44.7314, 10.1778",
           "Preparare incontro di ascolto",
           "Lumo",
           "02/10/2026",
@@ -72,7 +66,6 @@
         ],
         [
           "Prato delle Comete",
-          "44.7401, 10.1865",
           "Raccogliere proposte dei soggetti",
           "Vela",
           "06/10/2026",
@@ -80,7 +73,6 @@
         ],
         [
           "Bosco delle Vele",
-          "44.7279, 10.1847",
           "Controllare accessibilità",
           "Neri",
           "09/10/2026",
@@ -88,7 +80,6 @@
         ],
         [
           "Riva dei Nubi",
-          "44.7388, 10.1931",
           "Definire prossimi passaggi",
           "Lumo",
           "13/10/2026",
@@ -97,7 +88,6 @@
       ],
       "form": [
         "Luogo",
-        "Coordinate",
         "Attività",
         "Responsabile",
         "Scadenza",
@@ -124,7 +114,6 @@
       ],
       "columns": [
         "Luogo",
-        "Coordinate",
         "Domanda",
         "Da coinvolgere",
         "Scadenza",
@@ -133,7 +122,6 @@
       "rows": [
         [
           "Parco delle Vele",
-          "44.7321, 10.1842",
           "Quali attività sportive servono di più?",
           "Associazioni sportive",
           "20/09/2026",
@@ -141,7 +129,6 @@
         ],
         [
           "Piana dei Nubi",
-          "44.7354, 10.1881",
           "Quali spazi sono disponibili?",
           "Uffici tecnici",
           "23/09/2026",
@@ -149,7 +136,6 @@
         ],
         [
           "Campo delle Lanterne",
-          "44.7298, 10.1903",
           "Quali decisioni spettano alla giunta?",
           "Sindaco e assessori",
           "26/09/2026",
@@ -157,7 +143,6 @@
         ],
         [
           "Giardino dei Salici",
-          "44.7372, 10.1819",
           "Quali atti servono e chi li prepara?",
           "Segreteria e dirigenti",
           "30/09/2026",
@@ -165,7 +150,6 @@
         ],
         [
           "Piazza delle Nuvole",
-          "44.7314, 10.1778",
           "Quali risorse possono essere valutate?",
           "Soggetti finanziatori",
           "03/10/2026",
@@ -173,7 +157,6 @@
         ],
         [
           "Prato delle Comete",
-          "44.7401, 10.1865",
           "Come raccogliere proposte in modo trasparente?",
           "Associazioni e privati",
           "07/10/2026",
@@ -181,7 +164,6 @@
         ],
         [
           "Bosco delle Vele",
-          "44.7279, 10.1847",
           "Quali verifiche servono prima delle scelte?",
           "Segreteria e uffici",
           "10/10/2026",
@@ -189,7 +171,6 @@
         ],
         [
           "Riva dei Nubi",
-          "44.7388, 10.1931",
           "Quali scadenze vanno rispettate?",
           "Dirigenti e segreteria",
           "14/10/2026",
@@ -198,7 +179,6 @@
       ],
       "form": [
         "Luogo",
-        "Coordinate",
         "Domanda",
         "Da coinvolgere",
         "Scadenza",
@@ -225,85 +205,85 @@
       ],
       "columns": [
         "Luogo",
-        "Coordinate",
         "Compito",
         "Responsabile",
         "Scadenza",
-        "Stato"
+        "Stato",
+        "Atto di riferimento"
       ],
       "rows": [
         [
           "Parco delle Vele",
-          "44.7321, 10.1842",
           "Preparare nota per la giunta",
           "Vela",
           "19/09/2026",
-          "Assegnato"
+          "Assegnato",
+          "Delibera di giunta n. 12/2026"
         ],
         [
           "Piana dei Nubi",
-          "44.7354, 10.1881",
           "Raccogliere contributi delle associazioni",
           "Lumo",
           "24/09/2026",
-          "In corso"
+          "In corso",
+          "Da adottare"
         ],
         [
           "Campo delle Lanterne",
-          "44.7298, 10.1903",
           "Verificare passaggi e scadenze degli atti",
           "Neri",
           "28/09/2026",
-          "Assegnato"
+          "Assegnato",
+          "Determina di affidamento n. 8/2026"
         ],
         [
           "Giardino dei Salici",
-          "44.7372, 10.1819",
           "Confrontare ipotesi di gestione",
           "Da assegnare",
           "01/10/2026",
-          "Da assegnare"
+          "Da assegnare",
+          "Da adottare"
         ],
         [
           "Piazza delle Nuvole",
-          "44.7314, 10.1778",
           "Preparare incontro con i soggetti coinvolti",
           "Lumo",
           "05/10/2026",
-          "In corso"
+          "In corso",
+          "Delibera di giunta n. 15/2026"
         ],
         [
           "Prato delle Comete",
-          "44.7401, 10.1865",
           "Valutare opzioni di risorse e sostegno",
           "Vela",
           "08/10/2026",
-          "Assegnato"
+          "Assegnato",
+          "Da adottare"
         ],
         [
           "Bosco delle Vele",
-          "44.7279, 10.1847",
           "Controllare gli elementi da portare in decisione",
           "Da assegnare",
           "12/10/2026",
-          "Da assegnare"
+          "Da assegnare",
+          "Nota istruttoria n. 4/2026"
         ],
         [
           "Riva dei Nubi",
-          "44.7388, 10.1931",
           "Aggiornare il quadro delle attività",
           "Neri",
           "16/10/2026",
-          "In corso"
+          "In corso",
+          "Da adottare"
         ]
       ],
       "form": [
         "Luogo",
-        "Coordinate",
         "Compito",
         "Responsabile",
         "Scadenza",
-        "Stato"
+        "Stato",
+        "Atto di riferimento"
       ]
     },
     {
@@ -326,7 +306,6 @@
       ],
       "columns": [
         "Luogo",
-        "Coordinate",
         "Fase",
         "Responsabile",
         "Scadenza",
@@ -335,7 +314,6 @@
       "rows": [
         [
           "Parco delle Vele",
-          "44.7321, 10.1842",
           "Spiegare bisogni e obiettivi",
           "Supporto esterno Lumo",
           "21/09/2026",
@@ -343,7 +321,6 @@
         ],
         [
           "Piana dei Nubi",
-          "44.7354, 10.1881",
           "Presentare le tappe di lavoro",
           "Supporto esterno Vela",
           "24/09/2026",
@@ -351,7 +328,6 @@
         ],
         [
           "Campo delle Lanterne",
-          "44.7298, 10.1903",
           "Raccontare ruoli e responsabilità",
           "Supporto esterno Nubi",
           "28/09/2026",
@@ -359,7 +335,6 @@
         ],
         [
           "Giardino dei Salici",
-          "44.7372, 10.1819",
           "Raccogliere domande e proposte",
           "Supporto esterno Lumo",
           "02/10/2026",
@@ -367,7 +342,6 @@
         ],
         [
           "Piazza delle Nuvole",
-          "44.7314, 10.1778",
           "Descrivere le opzioni senza anticipare decisioni",
           "Supporto esterno Vela",
           "06/10/2026",
@@ -375,7 +349,6 @@
         ],
         [
           "Prato delle Comete",
-          "44.7401, 10.1865",
           "Condividere aggiornamenti verificati",
           "Supporto esterno Nubi",
           "10/10/2026",
@@ -383,7 +356,6 @@
         ],
         [
           "Bosco delle Vele",
-          "44.7279, 10.1847",
           "Illustrare controlli e prossimi passaggi",
           "Supporto esterno Lumo",
           "14/10/2026",
@@ -391,7 +363,6 @@
         ],
         [
           "Riva dei Nubi",
-          "44.7388, 10.1931",
           "Rendere conto dei risultati e delle scelte",
           "Supporto esterno Vela",
           "18/10/2026",
@@ -400,17 +371,179 @@
       ],
       "form": [
         "Luogo",
-        "Coordinate",
         "Fase",
         "Responsabile",
         "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "trasparenza-e-conti",
+      "title": "Trasparenza e conti",
+      "description": "Documenti, costi previsti e soggetti finanziatori della cittadella sportiva.",
+      "metrics": [
+        {
+          "label": "Documenti pubblicati",
+          "value": "2"
+        },
+        {
+          "label": "In arrivo",
+          "value": "4"
+        },
+        {
+          "label": "Costo totale previsto",
+          "value": "27.500 €"
+        }
+      ],
+      "columns": [
+        "Documento",
+        "In breve",
+        "Costo previsto (euro)",
+        "Chi paga",
+        "Pubblicato il",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Studio di fattibilità",
+          "Valutazione delle esigenze e delle possibili soluzioni",
+          "12000",
+          "Comune",
+          "12/09/2026",
+          "Pubblicato"
+        ],
+        [
+          "Analisi costi e rischi",
+          "Stima delle spese e dei principali rischi del progetto",
+          "3500",
+          "Comune",
+          "16/09/2026",
+          "Pubblicato"
+        ],
+        [
+          "Verifica convenienza rispetto all'appalto",
+          "Confronto tra gestione diretta e affidamento tramite appalto",
+          "8000",
+          "Comune",
+          "24/09/2026",
+          "In arrivo"
+        ],
+        [
+          "Parere dei revisori",
+          "Valutazione degli equilibri e della sostenibilità finanziaria",
+          "1500",
+          "Comune",
+          "30/09/2026",
+          "In arrivo"
+        ],
+        [
+          "Delibera di giunta",
+          "Atto di indirizzo per i passaggi successivi",
+          "0",
+          "Comune",
+          "08/10/2026",
+          "In arrivo"
+        ],
+        [
+          "Avviso pubblico ai privati",
+          "Raccolta di manifestazioni di interesse e proposte",
+          "2500",
+          "Comune",
+          "15/10/2026",
+          "In arrivo"
+        ]
+      ],
+      "form": [
+        "Documento",
+        "In breve",
+        "Costo previsto (euro)",
+        "Chi paga",
+        "Pubblicato il",
+        "Stato"
+      ]
+    },
+    {
+      "id": "parola-ai-cittadini",
+      "title": "La parola ai cittadini",
+      "description": "Proposte, domande e risposte del Comune.",
+      "metrics": [
+        {
+          "label": "Proposte ricevute",
+          "value": "6"
+        },
+        {
+          "label": "Accolte",
+          "value": "2"
+        },
+        {
+          "label": "Risposte entro 30 giorni",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Proposta o domanda",
+        "Da chi",
+        "Arrivata il",
+        "Risposta del Comune",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Aggiungere rastrelliere vicino al campo sportivo",
+          "Associazione sportiva",
+          "12/09/2026",
+          "La proposta è accolta; è in corso la verifica degli spazi.",
+          "Accolta"
+        ],
+        [
+          "Organizzare attività sportive per ragazze e ragazzi",
+          "Quartiere delle Vele",
+          "14/09/2026",
+          "Stiamo valutando calendario e disponibilità degli impianti.",
+          "In esame"
+        ],
+        [
+          "Prevedere un percorso sicuro per raggiungere il parco",
+          "Scuola delle Nuvole",
+          "16/09/2026",
+          "La richiesta è stata ricevuta e sarà esaminata dagli uffici.",
+          "Ricevuta"
+        ],
+        [
+          "Aprire la palestra anche la domenica mattina",
+          "Associazione sportiva",
+          "18/09/2026",
+          "La proposta è accolta in via sperimentale per il prossimo trimestre.",
+          "Accolta"
+        ],
+        [
+          "Installare una fontanella nell'area verde",
+          "Quartiere dei Salici",
+          "20/09/2026",
+          "La proposta non è accolta: l'area non dispone al momento degli allacci necessari.",
+          "Non accolta con motivo"
+        ],
+        [
+          "Creare uno spazio coperto per gli incontri delle associazioni",
+          "Scuola delle Lanterne",
+          "22/09/2026",
+          "La domanda è in esame con gli uffici tecnici.",
+          "In esame"
+        ]
+      ],
+      "form": [
+        "Proposta o domanda",
+        "Da chi",
+        "Arrivata il",
+        "Risposta del Comune",
         "Stato"
       ]
     }
   ],
   "layout": "mappa",
   "theme": {
-    "palette": "bordeaux-oro",
-    "fonts": "classico"
-  }
+    "palette": "verde-istituzionale",
+    "fonts": "moderno"
+  },
+  "navigation": "top"
 }
