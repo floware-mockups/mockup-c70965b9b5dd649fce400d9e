@@ -542,7 +542,7 @@
   ],
   "layout": "mappa",
   "theme": {
-    "palette": "verde-istituzionale",
+    "palette": "blu-istituzionale",
     "fonts": "moderno"
   },
   "navigation": "top"
